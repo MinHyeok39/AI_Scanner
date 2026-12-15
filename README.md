@@ -34,14 +34,14 @@ AI Scanner는 이 점검에서 반복되는 요청·응답 비교와 보고서 �
 
 ```mermaid
 flowchart LR
-    T[실습 서버<br/>사설 IP만 허용] --> S[능동 스캔<br/>링크·폼·입력 수집]
-    S --> P[규칙 지표<br/>정상 응답과 비교]
+    T[실습 서버<br/>사설 IP만 허용] --> S[능동 스캔<br/>링크·폼·입력<br/>수집]
+    S --> P[규칙 지표<br/>정상 응답과<br/>비교]
     B[Burp 원문<br/>JSON 입력] --> P
-    P --> A[AI 분석<br/>선택, 실패 시 규칙 결과]
+    P --> A[AI 분석<br/>선택, 실패 시<br/>규칙 결과]
     A --> V[결과 검증<br/>Pydantic]
     V --> G[진단 가이드<br/>MD · PDF]
     G --> R{담당자 검토<br/>review.json}
-    R -->|CONFIRMED<br/>NEW_FINDING| F[최종 보고서<br/>시큐어코딩 가이드]
+    R -->|CONFIRMED<br/>NEW_FINDING| F[최종 보고서<br/>시큐어코딩<br/>가이드]
     R -->|FALSE_POSITIVE| X[보고서에서 제외]
 ```
 
