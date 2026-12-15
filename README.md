@@ -2,13 +2,14 @@
 
 **웹 취약점 후보 탐지와 담당자 검토 기반 보고서 자동화 도구**
 
-가상 회사 Cortis의 취약한 사내 포털을 대상으로, HTTP 요청·응답에서 SQL Injection, XSS, File Upload 취약점 후보를 찾고 담당자가 확인한 항목만 최종 보고서로 만드는 진단 보조 도구입니다. 팀 프로젝트 REDRED에서 AI Scanner 개발과 대시보드 연동을 맡았습니다.
+가상 회사 Cortis의 취약한 사내 포털을 대상으로, HTTP 요청·응답에서 SQL Injection, XSS, File Upload 취약점 후보를 찾고 담당자가 확인한 항목만 최종 보고서로 만드는 진단 보조 도구입니다. 팀 프로젝트 REDRED에서 팀장을 맡았고, AI Scanner 개발과 대시보드 연동을 직접 담당했습니다.
 
 | 항목 | 내용 |
 |---|---|
 | 과정 | SK쉴더스 루키즈 모듈 프로젝트 2 |
 | 기간 | 2026.08 |
 | 팀 | 4조 REDRED |
+| 역할 | 팀장 |
 | 담당 | AI Scanner 설계·개발, 대시보드와 스캐너 연동 |
 | 팀 저장소 | [wjdwoghd/redred](https://github.com/wjdwoghd/redred) (취약 포털 구축, 수동 점검, 취약점별 분석 전체) |
 
@@ -171,7 +172,7 @@ AI_Scanner/
 |---|---|
 | 취약 사내 포털·DB 구축, 대시보드 기본 화면 | 팀원 |
 | 팀 README·문서 정리 | 팀원 |
-| AI Scanner 개발, 대시보드 연동 | **김민혁** |
+| 팀장, AI Scanner 개발, 대시보드 연동 | **김민혁** |
 
 <br>
 
